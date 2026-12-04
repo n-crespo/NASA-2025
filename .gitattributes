@@ -4,5 +4,6 @@ Makefile             linguist-detectable=false
 *.jprf               linguist-generated
 *.prl                linguist-generated
 *.html               linguist-generated
-*.xyz                linguist-vendored # trajectory data, not code
+# trajectory data, not code
+*.xyz                linguist-vendored
 pvs-strategies       linguist-language=Common-Lisp linguist-detectable=true
