@@ -1,1 +1,8 @@
-*.html linguist-detectable=false
+Makefile             linguist-detectable=false
+*.md                 linguist-detectable=true
+*.prf                linguist-generated
+*.jprf               linguist-generated
+*.prl                linguist-generated
+*.html               linguist-generated
+*.xyz                linguist-vendored # trajectory data, not code
+pvs-strategies       linguist-language=Common-Lisp linguist-detectable=true
